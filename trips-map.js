@@ -43,10 +43,10 @@
   };
   var trips = [
     { n: 'Rhode Island', d: 'January 8\u201311, 2026', v: 'myp', pts: ['rochester','westWarwick','bristol','germantown','rochester'],
-      pins: ['westWarwick','bristol'], soon: true,
+      pins: ['westWarwick','bristol'], link: 'rhode-island.html',
       note: 'Sleepwalker premiere at the Greenwich Odeum, dinner with Alice in Bristol, and an overnight with Toni &amp; Lucy in Germantown.' },
     { n: 'Old Forge / Inlet, NY', d: 'January 17\u201319, 2026', v: 'truck', pts: ['rochester','inlet','oldForge','rochester'],
-      pins: ['inlet'], soon: true,
+      pins: ['inlet'], link: 'old-forge.html',
       note: 'A winter trip to the Adirondacks.' },
     { n: 'Southern Trip: Miami, St. Augustine &amp; Beaufort', d: 'February 6\u201322, 2026 \u00b7 3,450 mi', v: 'myp',
       pts: ['rochester','stateCollege','hickory','asheville','tryon','miamiBeach','stAug','jaxBeach','beaufort','williamsport','rochester'],
@@ -58,7 +58,7 @@
     { n: 'Easter in the Hudson Valley', d: 'April 3\u20135, 2026', v: 'myp', pts: ['rochester','germantown','rochester'],
       pins: ['germantown'], link: 'easter.html' },
     { n: 'Langhorne / Philly &amp; Tannersville, PA', d: 'April 15\u201319, 2026', v: 'myp', pts: ['rochester','tannersville','langhorne','tannersville','rochester'],
-      pins: ['tannersville','langhorne'], soon: true,
+      pins: ['tannersville','langhorne'], link: 'langhorne-tannersville.html',
       note: 'Ted drove to Langhorne while Liz was on her LeMoyne girls trip, picked her up at PHL, and stopped in Tannersville.' },
     { n: 'State College, PA', d: 'Feb 6, May 3, Jun 19\u201320 &amp; Jul 21, 2026', v: 'myp24', pts: ['rochester','stateCollege','rochester'],
       pins: ['stateCollege'], soon: true,
@@ -70,7 +70,7 @@
       note: 'Costume fitting and three shoots in Troy for Liz\u2019s background work on The Gilded Age.' },
     { n: 'Clayton &amp; Thousand Islands Runs', d: 'Jun\u2013Aug &amp; Oct 26\u201328, 2026', v: 'myp24', pts: ['rochester','clayton','rochester'],
       pins: ['clayton'], link: 'boat-story.html',
-      note: 'Summer boat runs, 4th of July fireworks, and an October trip to meet Hayes Danforth.' },
+      note: 'Summer boat runs, 4th of July fireworks, and an October trip to meet Hayes Danforth.', octLink: 'clayton-october.html' },
     { n: 'Boat Season &amp; Erie Canal', d: 'June 2 \u2013 September 19, 2026', v: 'boat',
       pts: ['clayton','jolly','boldt','clayton','capeVincent','oswego','phoenix','pittsford'],
       pins: ['jolly','boldt','capeVincent','oswego','phoenix','pittsford'], link: 'boat-story.html',
@@ -91,6 +91,7 @@
     var linkHtml = t.link
       ? '<a class="map-link" href="' + t.link + '">Open chapter &rarr;</a>'
       : '<span class="map-soon">Coming soon</span>';
+    if (t.octLink) linkHtml += '<br><a class="map-link" href="' + t.octLink + '">October in Clayton: 538 Riverside Drive &rarr;</a>';
     var tripPopup = '<div class="map-popup"><strong>' + t.n + '</strong><br><span class="map-dates">' + t.d + '</span><br>' +
       '<span class="map-vehicle"><i style="background:' + colors[t.v] + '"></i>' + names[t.v] + '</span>' +
       (t.note ? '<br><span class="map-note">' + t.note + '</span>' : '') + '<br>' + linkHtml + '</div>';

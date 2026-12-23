@@ -605,3 +605,22 @@ body { font-size: 17px; line-height: 1.7; }
 @media (max-width: 640px) {
   .exposure-feature .photo-card:not(.standalone) figcaption { margin: 0; }
 }
+
+/* Chronological timeline: Boat Season sub-timeline */
+.boat-subtimeline {
+  border-left: 4px solid #0f9d8a;
+  margin: 6px 0 0 4px;
+  padding: 4px 0 4px 14px;
+}
+.boat-subtimeline .hub-card { margin-bottom: 18px; }
+.boat-album-link {
+  margin: 22px 0 6px;
+  padding: 14px 16px;
+  background: #eef8f6;
+  border: 1px solid #bfe3dc;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.boat-album-link a { color: #0000EE; text-decoration: underline; }
