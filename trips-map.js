@@ -9,7 +9,7 @@
   }).addTo(map);
 
   var colors = { myp: '#1f6fd1', truck: '#d1491f', boat: '#0f9d8a' };
-  var names = { myp: 'Model Y Performance', truck: 'Cybertruck', boat: 'Boat (not tracked by the cars)' };
+  var names = { myp: 'New Car', truck: 'TRUK', boat: 'Boat (not tracked by the cars)' };
   var P = {
     rochester: [43.1526, -77.5850], stateCollege: [40.7934, -77.8600], hickory: [35.7345, -81.3445],
     asheville: [35.5951, -82.5515], tryon: [35.2082, -82.2384], miamiBeach: [25.8170, -80.1400],
