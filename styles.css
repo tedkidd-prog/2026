@@ -455,3 +455,65 @@ a.chapter-link:hover { color: #1a0dab; text-decoration-thickness: 2px; }
 .photo-card.standalone.portrait {
   background: #f1eee8;
 }
+
+/* Exposure-style editorial rhythm: full-width standout -> tight 2- or 3-photo cluster */
+.exposure-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 18px 0 36px;
+}
+.exposure-feature {
+  width: 100%;
+}
+.exposure-feature .photo-card {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.exposure-feature .photo-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 76vh;
+  object-fit: cover;
+  display: block;
+}
+.exposure-feature .photo-card.portrait img {
+  aspect-ratio: auto;
+  max-height: 72vh;
+  object-fit: contain;
+  background: #f1eee8;
+}
+.exposure-cluster {
+  display: grid;
+  gap: 12px;
+}
+.exposure-cluster.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.exposure-cluster.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.exposure-cluster .photo-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.exposure-cluster .photo-card.portrait img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f1eee8;
+}
+@media (max-width: 700px) {
+  .exposure-cluster.cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .exposure-feature .photo-card img {
+    aspect-ratio: 4 / 3;
+  }
+}
+@media (max-width: 480px) {
+  .exposure-cluster.cols-2,
+  .exposure-cluster.cols-3 {
+    grid-template-columns: 1fr;
+  }
+}
