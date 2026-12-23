@@ -117,8 +117,21 @@ a.chapter-link:hover { color: #1a0dab; text-decoration-thickness: 2px; }
   object-fit: cover;
   display: block;
 }
+.hero-img-wrap.portrait {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  max-height: 76vh;
+  background: #1a1c1b;
+}
 .hero-img-wrap.portrait img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 72vh;
   object-fit: contain;
+  border-radius: 6px;
   background: #1a1c1b;
 }
 .hero-caption-bar { padding: 18px 26px 24px; }
