@@ -8,8 +8,8 @@
     maxZoom: 18
   }).addTo(map);
 
-  var colors = { myp: '#1f6fd1', myp24: '#7c3aed', truck: '#d1491f', boat: '#0f9d8a' };
-  var names = { myp: 'New Car', myp24: '2024 MYP', truck: 'TRUK', boat: 'Boat' };
+  var colors = { myp: '#1f6fd1', myp24: '#1f6fd1', truck: '#1f6fd1', boat: '#0f9d8a' };
+  var names = { myp: 'Road Trip', myp24: 'Road Trip', truck: 'Road Trip', boat: 'Boat' };
   var P = {
     rochester: [43.1526, -77.5850], stateCollege: [40.7934, -77.8600], hickory: [35.7345, -81.3445],
     asheville: [35.5951, -82.5515], tryon: [35.2082, -82.2384], miamiBeach: [25.8170, -80.1400],
@@ -36,14 +36,14 @@
     { n: 'Easter in the Hudson Valley', d: 'April 3\u20135, 2026', v: 'myp', pts: ['rochester','germantown','rochester'], pin: 'germantown', link: 'easter.html' },
     { n: 'Langhorne / Philly &amp; Tannersville, PA', d: 'April 15\u201319, 2026', v: 'myp', pts: ['rochester','tannersville','langhorne','tannersville','rochester'], pin: 'langhorne', soon: true,
       note: 'Ted drove to Langhorne while Liz was on her LeMoyne girls trip, picked her up at PHL, and stopped in Tannersville.' },
-    { n: 'State College, PA (2024 MYP)', d: 'May 3 &amp; June 19\u201320, 2026', v: 'myp24', pts: ['rochester','stateCollege','rochester'], pin: 'stateCollege', soon: true,
+    { n: 'State College, PA', d: 'May 3 &amp; June 19\u201320, 2026', v: 'myp24', pts: ['rochester','stateCollege','rochester'], pin: 'stateCollege', soon: true,
       note: 'Trips down to State College to visit Liz\u2019s uncle, Martin Cameron.' },
     { n: 'Niagara Falls Day Trip', d: 'May 11, 2026', v: 'myp24', pts: ['rochester','niagara','rochester'], pin: 'niagara', soon: true },
     { n: 'Troy, NY', d: 'May 18\u201319, 2026', v: 'myp', pts: ['rochester','troy','rochester'], pin: 'troy', soon: true,
       note: 'Liz\u2019s costume fitting in Troy for background work on The Gilded Age.' },
-    { n: 'Troy: The Gilded Age Shoots (2024 MYP)', d: 'May 30\u2013Jun 2, Jun 7\u20139 &amp; Jun 22\u201325, 2026', v: 'myp24', pts: ['rochester','troy','rochester'], pin: 'troy', soon: true,
+    { n: 'Troy: The Gilded Age Shoots', d: 'May 30\u2013Jun 2, Jun 7\u20139 &amp; Jun 22\u201325, 2026', v: 'myp24', pts: ['rochester','troy','rochester'], pin: 'troy', soon: true,
       note: 'Three trips to Troy for Liz\u2019s background work on The Gilded Age.' },
-    { n: 'Summer Clayton Runs (2024 MYP)', d: 'Jun 13\u201315, Jul 3\u20137 (4th of July), Jul 10\u201315, Jul 31\u2013Aug 4 &amp; Aug 28', v: 'myp24', pts: ['rochester','clayton','rochester'], pin: 'clayton', link: 'boat-story.html' },
+    { n: 'Summer Clayton Runs', d: 'Jun 13\u201315, Jul 3\u20137 (4th of July), Jul 10\u201315, Jul 31\u2013Aug 4 &amp; Aug 28', v: 'myp24', pts: ['rochester','clayton','rochester'], pin: 'clayton', link: 'boat-story.html' },
     { n: 'Boat Season &amp; Erie Canal', d: 'June 2 \u2013 September 19, 2026', v: 'boat',
       pts: ['clayton','jolly','boldt','clayton','capeVincent','oswego','phoenix','pittsford'], pin: 'jolly', link: 'boat-story.html',
       note: 'Clayton and the Thousand Islands, Jolly Island, Boldt Castle, and the Clayton-to-Pittsford canal run.' },
