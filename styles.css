@@ -440,3 +440,18 @@ a.chapter-link:hover { color: #1a0dab; text-decoration-thickness: 2px; }
 .video-embed { position: relative; width: 100%; max-width: 860px; aspect-ratio: 16 / 9; margin: 0 auto; border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
 .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .video-caption { text-align: center; margin: 10px auto 0; font-size: 15px; color: #555; }
+
+/* Standalone photo cards (no caption box underneath — photo-book feel) */
+.photo-card.standalone {
+  background: transparent;
+  border: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  border-radius: 10px;
+}
+.photo-card.standalone img {
+  height: 100%;
+  border-radius: 10px;
+}
+.photo-card.standalone.portrait {
+  background: #f1eee8;
+}
