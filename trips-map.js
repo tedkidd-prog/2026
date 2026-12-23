@@ -21,37 +21,48 @@
     tremper: [42.0500, -74.2800], clayton: [44.2395, -76.0858], jolly: [44.3160, -76.0700],
     boldt: [44.3440, -75.9220], capeVincent: [44.1270, -76.3330], oswego: [43.4553, -76.5105],
     phoenix: [43.2310, -76.3010], pittsford: [43.0900, -77.5150],
-    buffalo: [42.8864, -78.8784], niagara: [43.0962, -79.0377],
-    skaneateles: [42.9470, -76.4291], binghamton: [42.0987, -75.9180], whitePlains: [41.0340, -73.7629]
+    buffalo: [42.8864, -78.8784], niagara: [43.0962, -79.0377]
   };
   var trips = [
-    { n: 'Rhode Island', d: 'January 8\u201311, 2026', v: 'myp', pts: ['rochester','westWarwick','bristol','germantown','rochester'], pin: 'bristol', soon: true,
+    { n: 'Rhode Island', d: 'January 8\u201311, 2026', v: 'myp', pts: ['rochester','westWarwick','bristol','germantown','rochester'],
+      pins: ['westWarwick','bristol'], soon: true,
       note: 'Sleepwalker premiere at the Greenwich Odeum, dinner with Alice in Bristol, and an overnight with Toni &amp; Lucy in Germantown.' },
-    { n: 'Old Forge / Inlet, NY', d: 'January 17\u201319, 2026', v: 'truck', pts: ['rochester','inlet','oldForge','rochester'], pin: 'inlet', soon: true,
-      note: 'A winter trip to the Adirondacks in TRUK.' },
+    { n: 'Old Forge / Inlet, NY', d: 'January 17\u201319, 2026', v: 'truck', pts: ['rochester','inlet','oldForge','rochester'],
+      pins: ['inlet'], soon: true,
+      note: 'A winter trip to the Adirondacks.' },
     { n: 'Southern Trip: Miami, St. Augustine &amp; Beaufort', d: 'February 6\u201322, 2026 \u00b7 3,450 mi', v: 'myp',
-      pts: ['rochester','stateCollege','hickory','asheville','tryon','miamiBeach','stAug','jaxBeach','beaufort','williamsport','rochester'], pin: 'miamiBeach', link: 'southern-trip.html' },
-    { n: 'Buffalo Day Trip', d: 'March 9, 2026', v: 'myp24', pts: ['rochester','buffalo','rochester'], pin: 'buffalo', soon: true },
-    { n: '2026 Norwalk Film Festival', d: 'March 20\u201323, 2026', v: 'myp', pts: ['rochester','norwalk','rochester'], pin: 'norwalk', link: 'norwalk.html' },
-    { n: 'Easter in the Hudson Valley', d: 'April 3\u20135, 2026', v: 'myp', pts: ['rochester','germantown','rochester'], pin: 'germantown', link: 'easter.html' },
-    { n: 'Langhorne / Philly &amp; Tannersville, PA', d: 'April 15\u201319, 2026', v: 'myp', pts: ['rochester','tannersville','langhorne','tannersville','rochester'], pin: 'langhorne', soon: true,
+      pts: ['rochester','stateCollege','hickory','asheville','tryon','miamiBeach','stAug','jaxBeach','beaufort','williamsport','rochester'],
+      pins: ['hickory','asheville','miamiBeach','stAug','beaufort'], link: 'southern-trip.html' },
+    { n: 'Buffalo Day Trip', d: 'March 9, 2026', v: 'myp24', pts: ['rochester','buffalo','rochester'],
+      pins: ['buffalo'], soon: true },
+    { n: '2026 Norwalk Film Festival', d: 'March 20\u201323, 2026', v: 'myp', pts: ['rochester','norwalk','rochester'],
+      pins: ['norwalk'], link: 'norwalk.html' },
+    { n: 'Easter in the Hudson Valley', d: 'April 3\u20135, 2026', v: 'myp', pts: ['rochester','germantown','rochester'],
+      pins: ['germantown'], link: 'easter.html' },
+    { n: 'Langhorne / Philly &amp; Tannersville, PA', d: 'April 15\u201319, 2026', v: 'myp', pts: ['rochester','tannersville','langhorne','tannersville','rochester'],
+      pins: ['tannersville','langhorne'], soon: true,
       note: 'Ted drove to Langhorne while Liz was on her LeMoyne girls trip, picked her up at PHL, and stopped in Tannersville.' },
-    { n: 'State College, PA', d: 'May 3 &amp; June 19\u201320, 2026', v: 'myp24', pts: ['rochester','stateCollege','rochester'], pin: 'stateCollege', soon: true,
+    { n: 'State College, PA', d: 'Feb 6, May 3, Jun 19\u201320 &amp; Jul 21, 2026', v: 'myp24', pts: ['rochester','stateCollege','rochester'],
+      pins: ['stateCollege'], soon: true,
       note: 'Trips down to State College to visit Liz\u2019s uncle, Martin Cameron.' },
-    { n: 'Niagara Falls Day Trip', d: 'May 11, 2026', v: 'myp24', pts: ['rochester','niagara','rochester'], pin: 'niagara', soon: true },
-    { n: 'Troy, NY', d: 'May 18\u201319, 2026', v: 'myp', pts: ['rochester','troy','rochester'], pin: 'troy', soon: true,
-      note: 'Liz\u2019s costume fitting in Troy for background work on The Gilded Age.' },
-    { n: 'Troy: The Gilded Age Shoots', d: 'May 30\u2013Jun 2, Jun 7\u20139 &amp; Jun 22\u201325, 2026', v: 'myp24', pts: ['rochester','troy','rochester'], pin: 'troy', soon: true,
-      note: 'Three trips to Troy for Liz\u2019s background work on The Gilded Age.' },
-    { n: 'Summer Clayton Runs', d: 'Jun 13\u201315, Jul 3\u20137 (4th of July), Jul 10\u201315, Jul 31\u2013Aug 4 &amp; Aug 28', v: 'myp24', pts: ['rochester','clayton','rochester'], pin: 'clayton', link: 'boat-story.html' },
+    { n: 'Niagara Falls Day Trip', d: 'May 11, 2026', v: 'myp24', pts: ['rochester','niagara','rochester'],
+      pins: ['niagara'], soon: true },
+    { n: 'Troy: The Gilded Age', d: 'May 18\u201319, May 30\u2013Jun 2, Jun 7\u20139 &amp; Jun 22\u201325, 2026', v: 'myp24', pts: ['rochester','troy','rochester'],
+      pins: ['troy'], soon: true,
+      note: 'Costume fitting and three shoots in Troy for Liz\u2019s background work on The Gilded Age.' },
+    { n: 'Clayton &amp; Thousand Islands Runs', d: 'Jun\u2013Aug &amp; Oct 26\u201328, 2026', v: 'myp24', pts: ['rochester','clayton','rochester'],
+      pins: ['clayton'], link: 'boat-story.html',
+      note: 'Summer boat runs, 4th of July fireworks, and an October trip to meet Hayes Danforth.' },
     { n: 'Boat Season &amp; Erie Canal', d: 'June 2 \u2013 September 19, 2026', v: 'boat',
-      pts: ['clayton','jolly','boldt','clayton','capeVincent','oswego','phoenix','pittsford'], pin: 'jolly', link: 'boat-story.html',
+      pts: ['clayton','jolly','boldt','clayton','capeVincent','oswego','phoenix','pittsford'],
+      pins: ['jolly','boldt','capeVincent','oswego','phoenix','pittsford'], link: 'boat-story.html',
       note: 'Clayton and the Thousand Islands, Jolly Island, Boldt Castle, and the Clayton-to-Pittsford canal run.' },
-    { n: 'Charleston Trip: Annie &amp; Max\u2019s Wedding', d: 'July 21\u201326, 2026', v: 'myp', pts: ['rochester','stateCollege','charleston','rochester'], pin: 'charleston', link: 'charleston.html' },
-    { n: 'Jamestown, NY: Lucille Ball Museum', d: 'October 11, 2026', v: 'myp', pts: ['rochester','jamestown','rochester'], pin: 'jamestown', soon: true },
-    { n: 'Clayton: Meeting Hayes Danforth', d: 'October 26\u201328, 2026', v: 'truck', pts: ['rochester','clayton','rochester'], pin: 'clayton', soon: true,
-      note: 'Trip up to Clayton in TRUK to meet with Hayes Danforth (owner of the former KeyBank building at 538 Riverside Drive).' },
-    { n: 'Andrew Camarata Book Signing', d: 'December 11\u201312, 2026', v: 'truck', pts: ['rochester','tremper','rochester'], pin: 'tremper', link: 'camarata.html' }
+    { n: 'Charleston Trip: Annie &amp; Max\u2019s Wedding', d: 'July 21\u201326, 2026', v: 'myp', pts: ['rochester','stateCollege','charleston','rochester'],
+      pins: ['charleston'], link: 'charleston.html' },
+    { n: 'Jamestown, NY: Lucille Ball Museum', d: 'October 11, 2026', v: 'myp', pts: ['rochester','jamestown','rochester'],
+      pins: ['jamestown'], soon: true },
+    { n: 'Andrew Camarata Book Signing', d: 'December 11\u201312, 2026', v: 'truck', pts: ['rochester','tremper','rochester'],
+      pins: ['tremper'], link: 'camarata.html' }
   ];
   var bounds = [];
   trips.forEach(function (t) {
@@ -59,16 +70,21 @@
     var line = L.polyline(latlngs, { color: colors[t.v], weight: t.v === 'boat' ? 4 : 3, opacity: 0.75,
       dashArray: t.v === 'boat' ? '6 6' : null }).addTo(map);
     bounds = bounds.concat(latlngs);
-    var end = P[t.pin] || latlngs[Math.floor(latlngs.length / 2)];
-    var marker = L.circleMarker(end, { radius: 8, color: '#fff', weight: 2, fillColor: colors[t.v], fillOpacity: 1 }).addTo(map);
     var linkHtml = t.link
       ? '<a class="map-link" href="' + t.link + '">Open chapter &rarr;</a>'
       : '<span class="map-soon">Coming soon</span>';
     var popup = '<div class="map-popup"><strong>' + t.n + '</strong><br><span class="map-dates">' + t.d + '</span><br>' +
       '<span class="map-vehicle"><i style="background:' + colors[t.v] + '"></i>' + names[t.v] + '</span>' +
       (t.note ? '<br><span class="map-note">' + t.note + '</span>' : '') + '<br>' + linkHtml + '</div>';
-    marker.bindPopup(popup, { maxWidth: 260 });
     line.bindPopup(popup, { maxWidth: 260 });
+    (t.pins || []).forEach(function (pk) {
+      var pt = P[pk];
+      if (!pt) return;
+      var marker = L.circleMarker(pt, { radius: 7, color: '#fff', weight: 2, fillColor: colors[t.v], fillOpacity: 1 }).addTo(map);
+      marker.bindPopup(popup, { maxWidth: 260 });
+    });
   });
+  L.circleMarker(P.rochester, { radius: 8, color: '#fff', weight: 2.5, fillColor: '#111827', fillOpacity: 1 })
+    .addTo(map).bindPopup('<div class="map-popup"><strong>Home &mdash; Rochester, NY</strong><br><span class="map-dates">Starting point for 19,014 road-trip miles</span></div>', { maxWidth: 240 });
   map.fitBounds(bounds, { padding: [18, 18] });
 })();
