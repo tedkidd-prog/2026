@@ -23,6 +23,24 @@
     phoenix: [43.2310, -76.3010], pittsford: [43.0900, -77.5150],
     buffalo: [42.8864, -78.8784], niagara: [43.0962, -79.0377]
   };
+  var stopLabels = {
+    westWarwick: { t: 'East Greenwich, RI', s: 'Jan 8 \u00b7 Sleepwalker movie premiere at the Greenwich Odeum' },
+    bristol: { t: 'Bristol, RI', s: 'Jan 9 \u00b7 Dinner with Alice' },
+    hickory: { t: 'Hickory, NC', s: 'Feb 7 \u00b7 Rex\u2019s first lacrosse game (#2 Tampa 13, #7 Lenoir-Rhyne 10)' },
+    asheville: { t: 'Asheville, NC', s: 'Feb 7\u20138 \u00b7 Overnight stay after Hickory' },
+    miamiBeach: { t: 'Miami Beach, FL', s: 'Feb 9\u201313 \u00b7 Miami International Boat Show' },
+    stAug: { t: 'St. Augustine, FL', s: 'Feb 14 \u00b7 Rex\u2019s lacrosse game (#2 Tampa 8, #17 Flagler 7)' },
+    jaxBeach: { t: 'Neptune Beach / Jacksonville, FL', s: 'Feb 15\u201316 \u00b7 Overnight stay on the coast' },
+    beaufort: { t: 'Beaufort, SC', s: 'Feb 17\u201321 \u00b7 Beaufort International Film Festival (Rhett House Inn)' },
+    tannersville: { t: 'Tannersville, PA', s: 'Apr 18\u201319 \u00b7 Overnight stop on the way home' },
+    langhorne: { t: 'Langhorne / Philly, PA', s: 'Apr 16\u201318 \u00b7 Overnight stay &amp; PHL airport pickup' },
+    jolly: { t: 'Jolly Island', s: 'Jun 22\u201325 \u00b7 Rudi &amp; Lee hiking up to Sissy\u2019s memorial' },
+    boldt: { t: 'Boldt Castle (Heart Island)', s: 'Jun 27\u201328 \u00b7 Boat run with Mike Calabrese' },
+    capeVincent: { t: 'Cape Vincent, NY', s: 'Aug 29 \u00b7 First overnight stop on the canal trip' },
+    oswego: { t: 'Oswego, NY', s: 'Aug 31 \u00b7 Entering the Oswego Canal from Lake Ontario' },
+    phoenix: { t: 'Phoenix, NY', s: 'Sep 1 \u00b7 Overnight canal wall stop &amp; MV Thunderbolt' },
+    pittsford: { t: 'Pittsford, NY', s: 'Sep 19 \u00b7 Arriving home at the Erie Canal wall' }
+  };
   var trips = [
     { n: 'Rhode Island', d: 'January 8\u201311, 2026', v: 'myp', pts: ['rochester','westWarwick','bristol','germantown','rochester'],
       pins: ['westWarwick','bristol'], soon: true,
@@ -32,7 +50,7 @@
       note: 'A winter trip to the Adirondacks.' },
     { n: 'Southern Trip: Miami, St. Augustine &amp; Beaufort', d: 'February 6\u201322, 2026 \u00b7 3,450 mi', v: 'myp',
       pts: ['rochester','stateCollege','hickory','asheville','tryon','miamiBeach','stAug','jaxBeach','beaufort','williamsport','rochester'],
-      pins: ['hickory','asheville','miamiBeach','stAug','beaufort'], link: 'southern-trip.html' },
+      pins: ['hickory','asheville','miamiBeach','stAug','jaxBeach','beaufort'], link: 'southern-trip.html' },
     { n: 'Buffalo Day Trip', d: 'March 9, 2026', v: 'myp24', pts: ['rochester','buffalo','rochester'],
       pins: ['buffalo'], soon: true },
     { n: '2026 Norwalk Film Festival', d: 'March 20\u201323, 2026', v: 'myp', pts: ['rochester','norwalk','rochester'],
@@ -73,15 +91,20 @@
     var linkHtml = t.link
       ? '<a class="map-link" href="' + t.link + '">Open chapter &rarr;</a>'
       : '<span class="map-soon">Coming soon</span>';
-    var popup = '<div class="map-popup"><strong>' + t.n + '</strong><br><span class="map-dates">' + t.d + '</span><br>' +
+    var tripPopup = '<div class="map-popup"><strong>' + t.n + '</strong><br><span class="map-dates">' + t.d + '</span><br>' +
       '<span class="map-vehicle"><i style="background:' + colors[t.v] + '"></i>' + names[t.v] + '</span>' +
       (t.note ? '<br><span class="map-note">' + t.note + '</span>' : '') + '<br>' + linkHtml + '</div>';
-    line.bindPopup(popup, { maxWidth: 260 });
+    line.bindPopup(tripPopup, { maxWidth: 260 });
     (t.pins || []).forEach(function (pk) {
       var pt = P[pk];
       if (!pt) return;
+      var sl = stopLabels[pk];
+      var pinPopup = sl
+        ? '<div class="map-popup"><strong>' + sl.t + '</strong><br><span class="map-dates">' + sl.s + '</span><br>' +
+          '<span class="map-vehicle"><i style="background:' + colors[t.v] + '"></i>' + t.n + '</span><br>' + linkHtml + '</div>'
+        : tripPopup;
       var marker = L.circleMarker(pt, { radius: 7, color: '#fff', weight: 2, fillColor: colors[t.v], fillOpacity: 1 }).addTo(map);
-      marker.bindPopup(popup, { maxWidth: 260 });
+      marker.bindPopup(pinPopup, { maxWidth: 260 });
     });
   });
   L.circleMarker(P.rochester, { radius: 8, color: '#fff', weight: 2.5, fillColor: '#111827', fillOpacity: 1 })
