@@ -856,3 +856,15 @@ figcaption.photo-summary {
     margin-right: auto;
   }
 }
+
+/* Expand all beside each Show photos button */
+.shell-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+@media (max-width: 720px) {
+  .chapter-feed .shell-actions { margin-left: 2.5%; }
+  .chapter-feed .shell-actions .expand-btn { margin-left: 0; }
+}

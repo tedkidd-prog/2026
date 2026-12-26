@@ -179,7 +179,7 @@
     return frag;
   }
 
-  document.querySelectorAll('.chapter-shell .expand-btn').forEach(function (btn) {
+  document.querySelectorAll('.chapter-shell .expand-btn:not(.expand-all-btn):not(.collapse-btn)').forEach(function (btn) {
     var shell = btn.closest('.chapter-shell');
     var panel = document.getElementById(btn.getAttribute('aria-controls'));
     var src = shell.getAttribute('data-chapter');
@@ -270,4 +270,37 @@
       mapsBtn.textContent = open ? 'Show all trip maps (19)' : 'Hide trip maps';
     });
   }
+
+  var chapterBtns = Array.prototype.slice.call(document.querySelectorAll('.chapter-shell .expand-btn:not(.expand-all-btn):not(.collapse-btn)'));
+  var allBtns = Array.prototype.slice.call(document.querySelectorAll('.expand-all-btn'));
+  function allChaptersOpen() {
+    return chapterBtns.length > 0 && chapterBtns.every(function (b) {
+      return b.getAttribute('aria-expanded') === 'true';
+    });
+  }
+  function syncAllButtons() {
+    var open = allChaptersOpen();
+    allBtns.forEach(function (b) {
+      b.textContent = open ? 'Collapse all' : 'Expand all';
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  allBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var collapse = allChaptersOpen();
+      chapterBtns.forEach(function (btn) {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        if (collapse && open) btn.click();
+        if (!collapse && !open && !btn.disabled) btn.click();
+      });
+      syncAllButtons();
+    });
+  });
+  if (window.MutationObserver) {
+    var obs = new MutationObserver(syncAllButtons);
+    chapterBtns.forEach(function (b) {
+      obs.observe(b, { attributes: true, attributeFilter: ['aria-expanded'] });
+    });
+  }
+  syncAllButtons();
 })();
