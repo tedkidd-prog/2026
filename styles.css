@@ -709,6 +709,7 @@ html { scroll-behavior: smooth; }
   .chapter-feed .expand-btn { margin-left: 2.5%; }
   .chapter-feed .shell-lead,
   .chapter-feed .feed-photo,
+  .chapter-feed .feed-map,
   .chapter-feed .feed-photo img,
   .chapter-feed .feed-heading,
   .chapter-feed .feed-blurb,
@@ -727,6 +728,7 @@ html { scroll-behavior: smooth; }
 @media (max-width: 720px) {
   .chapter-feed .shell-lead,
   .chapter-feed .feed-photo,
+  .chapter-feed .feed-map,
   .chapter-feed .feed-heading,
   .chapter-feed .feed-blurb,
   .chapter-feed .feed-video,
@@ -744,3 +746,26 @@ html { scroll-behavior: smooth; }
   }
   .chapter-feed .feed-photo img { width: 100%; max-width: 100%; }
 }
+
+/* Chunk 2: larger, higher-contrast photo captions/summaries for phone readability */
+.photo-card figcaption,
+.exposure-cluster .photo-card:not(.standalone) figcaption,
+.exposure-feature .photo-card:not(.standalone) figcaption,
+.feed-photo figcaption,
+.video-caption,
+.feed-map figcaption {
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: #1f2328;
+}
+.photo-meta { font-size: 0.95rem; color: #4b5563; }
+.lb-caption { font-size: 1.1rem; line-height: 1.45; color: #ffffff; }
+.lb-meta { font-size: 0.95rem; color: #d1d5db; }
+
+/* Chunk 2: travel map screenshot at the top of an opened chapter */
+.feed-map { margin: 0 auto 20px; width: 100%; }
+.feed-map img {
+  display: block; width: 100%; height: auto; border-radius: 8px; cursor: pointer;
+  border: 1px solid #d9d9d9; background: #eef1f3;
+}
+.feed-map figcaption { margin-top: 8px; text-align: center; font-weight: 600; }

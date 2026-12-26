@@ -85,6 +85,49 @@
     return fig;
   }
 
+  /* Chunk 2: static travel-map screenshots shown at the top of an opened chapter. */
+  var MAPS = {
+    'rhode-island.html': ['rhode-island', 'Trip route \u00b7 Rochester \u2192 Rhode Island \u2192 Germantown \u2192 Rochester \u00b7 26MYP'],
+    'old-forge.html': ['old-forge', 'Trip route \u00b7 Rochester \u2192 Inlet & Old Forge \u2192 Rochester \u00b7 Truk'],
+    'southern-trip.html': ['southern-trip', 'Trip route \u00b7 Rochester \u2192 Hickory \u2192 Miami Beach \u2192 Beaufort \u2192 Rochester \u00b7 26MYP'],
+    'norwalk.html': ['norwalk', 'Trip route \u00b7 Rochester \u2192 Norwalk \u2192 Rochester \u00b7 26MYP'],
+    'easter.html': ['easter', 'Trip route \u00b7 Rochester \u2192 Germantown \u2192 Rochester \u00b7 26MYP'],
+    'langhorne-tannersville.html': ['langhorne-tannersville', 'Trip route \u00b7 Rochester \u2192 Langhorne / Philly \u2192 Tannersville \u2192 Rochester \u00b7 26MYP'],
+    'charleston.html': ['charleston', 'Trip route \u00b7 Rochester \u2192 State College \u2192 Charleston \u2192 Rochester \u00b7 26MYP'],
+    'camarata.html': ['camarata', 'Trip route \u00b7 Rochester \u2192 Mount Tremper \u2192 Rochester \u00b7 Truk'],
+    'clayton-october.html': ['clayton-october', 'Trip route \u00b7 Rochester \u2192 Clayton \u2192 Rochester \u00b7 24MYP'],
+    'boat-story.html': ['boat-story', 'Boat route \u00b7 Clayton & the Thousand Islands \u2192 Erie Canal \u2192 Pittsford \u00b7 Boat'],
+    'spoke-1-rudi-lee.html': ['spoke-1-rudi-lee', 'Boat route \u00b7 Clayton \u2192 Jolly Island \u00b7 Boat'],
+    'spoke-2-boldt-castle.html': ['spoke-2-boldt-castle', 'Boat route \u00b7 Clayton \u2192 Boldt Castle \u00b7 Boat'],
+    'spoke-3-clayton-sunsets.html': ['spoke-3-clayton-sunsets', 'Clayton, NY \u00b7 Boat'],
+    'spoke-4-french-bay.html': ['spoke-3-clayton-sunsets', 'French Bay Marina, Clayton, NY \u00b7 Boat'],
+    'spoke-5-riverside-drive.html': ['spoke-3-clayton-sunsets', 'Clayton, NY \u00b7 Boat'],
+    'spoke-6-jim-lisa.html': ['spoke-3-clayton-sunsets', 'Clayton, NY \u00b7 Boat'],
+    'spoke-7-canal-trip.html': ['spoke-7-canal-trip', 'Boat route \u00b7 Clayton \u2192 Cape Vincent \u2192 Oswego \u2192 Phoenix \u2192 Pittsford \u00b7 Boat']
+  };
+
+  function makeMap(src) {
+    var m = MAPS[src];
+    if (!m) return null;
+    var fig = document.createElement('figure');
+    fig.className = 'feed-map';
+    var img = document.createElement('img');
+    img.src = 'img/maps/' + m[0] + '.jpg';
+    img.alt = m[1];
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.width = 900;
+    img.height = 640;
+    img.setAttribute('data-full', img.src);
+    img.setAttribute('data-caption', m[1]);
+    img.setAttribute('data-meta', '');
+    var cap = document.createElement('figcaption');
+    cap.textContent = m[1];
+    fig.appendChild(img);
+    fig.appendChild(cap);
+    return fig;
+  }
+
   function buildPhotos(doc, leadSrc) {
     var frag = document.createDocumentFragment();
     var main = doc.querySelector('main') || doc.body;
@@ -162,6 +205,8 @@
       }).then(function (txt) {
         var doc = new DOMParser().parseFromString(txt, 'text/html');
         panel.innerHTML = '';
+        var mapFig = makeMap(src);
+        if (mapFig) panel.appendChild(mapFig);
         panel.appendChild(buildPhotos(doc, lead ? lead.getAttribute('src') : ''));
         var link = document.createElement('p');
         link.className = 'feed-chapter-link';
