@@ -87,6 +87,7 @@
 
   /* Chunk 2: static travel-map screenshots shown at the top of an opened chapter. */
   var MAPS = {
+    'car-addiction.html': ['car-addiction', 'Pickup route \u00b7 Rochester \u2192 Oneida delivery \u2192 Rochester \u00b7 26MYP'],
     'rhode-island.html': ['rhode-island', 'Trip route \u00b7 Rochester \u2192 Rhode Island \u2192 Germantown \u2192 Rochester \u00b7 26MYP'],
     'old-forge.html': ['old-forge', 'Trip route \u00b7 Rochester \u2192 Inlet & Old Forge \u2192 Rochester \u00b7 Truk'],
     'southern-trip.html': ['southern-trip', 'Trip route \u00b7 Rochester \u2192 Hickory \u2192 Miami Beach \u2192 Beaufort \u2192 Rochester \u00b7 26MYP'],

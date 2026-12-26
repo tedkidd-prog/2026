@@ -786,3 +786,18 @@ figcaption.photo-summary {
 .hero-photo-summary { padding: 10px 16px 0; }
 .spotlight-summary { color: #1f2328; }
 .lead-summary { margin: 8px auto 12px; }
+
+/* Standalone chapter pages: travel map at the top of the content */
+.chapter-map { margin: 0 auto 24px; width: 100%; }
+@media (max-width: 720px) {
+  .chapter-map {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95vw;
+    max-width: 95vw;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+  }
+}
