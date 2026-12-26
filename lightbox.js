@@ -13,8 +13,14 @@
   var imgEl = lb.querySelector('img');
   var capEl = lb.querySelector('.lb-caption');
   var metaEl = lb.querySelector('.lb-meta');
-  var items = Array.prototype.slice.call(document.querySelectorAll('[data-full]'));
   var cur = 0;
+
+  /* Items are collected when the lightbox opens so photos injected later
+     (inline chapter expansion on the home page) work too. */
+  function allItems() {
+    return Array.prototype.slice.call(document.querySelectorAll('[data-full]'));
+  }
+  var items = allItems();
 
   function show(idx) {
     if (!items.length) return;
@@ -33,8 +39,11 @@
     document.body.style.overflow = '';
   }
 
-  items.forEach(function(el, idx) {
-    el.addEventListener('click', function() { show(idx); });
+  document.addEventListener('click', function(e) {
+    var el = e.target.closest ? e.target.closest('[data-full]') : null;
+    if (!el || lb.contains(el)) return;
+    items = allItems();
+    show(items.indexOf(el));
   });
 
   lb.querySelector('.lb-close').addEventListener('click', close);
