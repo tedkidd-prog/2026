@@ -48,7 +48,7 @@
     { n: 'Old Forge / Inlet, NY', d: 'January 17\u201319, 2026', v: 'truck', pts: ['rochester','inlet','oldForge','rochester'],
       pins: ['inlet'], link: 'old-forge.html',
       note: 'A winter trip to the Adirondacks.' },
-    { n: 'Southern Trip: Miami, St. Augustine &amp; Beaufort', d: 'February 6\u201322, 2026 \u00b7 3,450 mi', v: 'myp',
+    { n: 'Hickory Lacrosse, Miami Boat Show, St. Augustine Lacrosse, Beaufort Film Festival', d: 'February 6\u201322, 2026 \u00b7 3,450 mi', v: 'myp',
       pts: ['rochester','stateCollege','hickory','asheville','tryon','miamiBeach','stAug','jaxBeach','beaufort','williamsport','rochester'],
       pins: ['hickory','asheville','miamiBeach','stAug','jaxBeach','beaufort'], link: 'southern-trip.html' },
     { n: 'Buffalo Day Trip', d: 'March 9, 2026', v: 'myp24', pts: ['rochester','buffalo','rochester'],

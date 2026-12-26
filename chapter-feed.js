@@ -259,4 +259,15 @@
       });
     });
   });
+
+  var mapsBtn = document.querySelector('.trip-maps-toggle');
+  if (mapsBtn) {
+    var mapsPanel = document.getElementById(mapsBtn.getAttribute('aria-controls'));
+    mapsBtn.addEventListener('click', function () {
+      var open = mapsBtn.getAttribute('aria-expanded') === 'true';
+      mapsPanel.hidden = open;
+      mapsBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      mapsBtn.textContent = open ? 'Show all trip maps (19)' : 'Hide trip maps';
+    });
+  }
 })();

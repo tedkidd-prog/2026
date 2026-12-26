@@ -801,3 +801,58 @@ figcaption.photo-summary {
     box-sizing: border-box;
   }
 }
+
+/* Trip maps album under Our 2026 Trips */
+.trip-maps-toggle { display: block; margin: 14px auto 0; }
+.trip-maps-album {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 18px 0 4px;
+}
+.trip-maps-album[hidden] { display: none; }
+.trip-map-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.trip-map-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #eef1f3;
+}
+.trip-map-title {
+  display: block;
+  padding: 10px 12px 0;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  font-weight: 650;
+  color: #0000EE;
+}
+.trip-map-date {
+  display: block;
+  padding: 2px 12px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+.trip-map-caption {
+  display: block;
+  padding: 4px 12px 12px;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: #1f2328;
+}
+@media (max-width: 720px) {
+  .trip-maps-album { grid-template-columns: 1fr; gap: 16px; }
+  .trip-map-card {
+    width: 95%;
+    max-width: 95vw;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
