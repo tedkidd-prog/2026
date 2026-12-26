@@ -769,3 +769,20 @@ html { scroll-behavior: smooth; }
   border: 1px solid #d9d9d9; background: #eef1f3;
 }
 .feed-map figcaption { margin-top: 8px; text-align: center; font-weight: 600; }
+
+/* Chunk 3: People · Date · Location photo summaries */
+.photo-summary,
+figcaption.photo-summary {
+  display: block;
+  margin: 8px auto 0;
+  padding: 0 6px;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: #1f2328;
+  text-align: center;
+  font-weight: 500;
+  background: transparent;
+}
+.hero-photo-summary { padding: 10px 16px 0; }
+.spotlight-summary { color: #1f2328; }
+.lead-summary { margin: 8px auto 12px; }

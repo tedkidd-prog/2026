@@ -155,7 +155,8 @@
         frag.appendChild(makeFigure(img, captionText(n)));
       } else if (n.matches('.fsd-spotlight')) {
         var simg = n.querySelector('img');
-        if (simg) frag.appendChild(makeFigure(simg, ''));
+        var ssum = n.querySelector('.spotlight-summary');
+        if (simg) frag.appendChild(makeFigure(simg, ssum ? ssum.innerHTML.trim() : ''));
         var box = n.cloneNode(true);
         box.querySelectorAll('img').forEach(function (i) { i.remove(); });
         box.classList.add('feed-spotlight');
@@ -205,6 +206,27 @@
       }).then(function (txt) {
         var doc = new DOMParser().parseFromString(txt, 'text/html');
         panel.innerHTML = '';
+        /* Title photo summary: hero summary from the chapter page, or the matching figure caption (solar roof). */
+        if (lead) {
+          var leadCap = '';
+          var heroSum = doc.querySelector('.hero-photo-summary');
+          if (heroSum) leadCap = heroSum.innerHTML.trim();
+          else {
+            var lb = base(lead.getAttribute('src')).replace('-hero-', '-');
+            doc.querySelectorAll('figure.photo-card').forEach(function (fg) {
+              var fi = fg.querySelector('img');
+              if (!leadCap && fi && base(fi.getAttribute('src')) === base(lead.getAttribute('src'))) leadCap = captionText(fg);
+            });
+          }
+          var oldLeadCap = shell.querySelector('.lead-summary');
+          if (oldLeadCap) oldLeadCap.remove();
+          if (leadCap) {
+            var lc = document.createElement('p');
+            lc.className = 'photo-summary lead-summary';
+            lc.innerHTML = leadCap;
+            lead.insertAdjacentElement('afterend', lc);
+          }
+        }
         var mapFig = makeMap(src);
         if (mapFig) panel.appendChild(mapFig);
         panel.appendChild(buildPhotos(doc, lead ? lead.getAttribute('src') : ''));
