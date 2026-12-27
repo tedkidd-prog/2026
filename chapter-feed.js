@@ -96,7 +96,7 @@
     'langhorne-tannersville.html': ['langhorne-tannersville', 'Trip route \u00b7 Rochester \u2192 Langhorne / Philly \u2192 Rochester \u00b7 26MYP'],
     'charleston.html': ['charleston', 'Trip route \u00b7 Rochester \u2192 State College \u2192 Charleston \u2192 Rochester \u00b7 26MYP'],
     'camarata.html': ['camarata', 'Trip route \u00b7 Rochester \u2192 Mount Tremper \u2192 Rochester \u00b7 Truk'],
-    'clayton-october.html': ['clayton-october', 'Trip route \u00b7 Rochester \u2192 Clayton \u2192 Rochester \u00b7 24MYP'],
+    'clayton-october.html': ['clayton-october', 'Trip route \u00b7 Rochester \u2192 Clayton \u2192 Rochester \u00b7 Truk'],
     'boat-story.html': ['boat-story', 'Boat route \u00b7 Clayton & the Thousand Islands \u2192 Erie Canal \u2192 Pittsford \u00b7 Boat'],
     'spoke-1-rudi-lee.html': ['spoke-1-rudi-lee', 'Boat route \u00b7 Clayton \u2192 Jolly Island \u00b7 Boat'],
     'spoke-2-boldt-castle.html': ['spoke-2-boldt-castle', 'Boat route \u00b7 Clayton \u2192 Boldt Castle \u00b7 Boat'],
@@ -104,8 +104,8 @@
     'july-fireworks.html': ['spoke-3-clayton-sunsets', '538 Riverside Drive, Clayton, NY'],
     'spoke-4-french-bay.html': ['spoke-3-clayton-sunsets', 'French Bay Marina, Clayton, NY \u00b7 Boat'],
     'spoke-5-riverside-drive.html': ['spoke-3-clayton-sunsets', 'Clayton, NY \u00b7 Boat'],
-    'spoke-6-jim-lisa.html': ['spoke-1-rudi-lee', 'Boat route \u00b7 Clayton \u2192 west of Grindstone \u2192 Jolly Island \u2192 east of Grindstone \u2192 Clayton \u00b7 Boat'],
-    'spoke-7-canal-trip.html': ['spoke-7-canal-trip', 'Boat route \u00b7 Clayton \u2192 Cape Vincent \u2192 Oswego \u2192 Phoenix \u2192 Pittsford \u00b7 Boat']
+    'spoke-6-jim-lisa.html': ['spoke-6-jim-lisa', 'Boat route \u00b7 Clayton \u2192 Grindstone & Jolly Island \u2192 The Narrows \u2192 Thousand Island Park \u2192 Clayton \u00b7 Boat'],
+    'spoke-7-canal-trip.html': ['spoke-7-canal-trip', 'Boat route \u00b7 Clayton \u2192 Cape Vincent \u2192 Sackets Harbor \u2192 Oswego \u2192 Phoenix \u2192 Pittsford \u00b7 Boat']
   };
 
   function makeMap(src) {
@@ -114,7 +114,7 @@
     var fig = document.createElement('figure');
     fig.className = 'feed-map';
     var img = document.createElement('img');
-    img.src = 'img/maps/' + m[0] + '.jpg';
+    img.src = 'img/maps/' + m[0] + '.jpg' + ((m[0] === 'spoke-7-canal-trip' || m[0] === 'clayton-october') ? '?v=2' : '');
     img.alt = m[1];
     img.loading = 'lazy';
     img.decoding = 'async';

@@ -23,7 +23,7 @@
  west4:[44.2820,-76.1680], west5:[44.2960,-76.1500],
  east1:[44.3000,-76.1280], east2:[44.3140,-76.1000], east3:[44.3180,-76.0700],
  east4:[44.3000,-76.0550], east5:[44.2750,-76.0580], east6:[44.2520,-76.0650],
-    boldt: [44.3440, -75.9220], capeVincent: [44.1270, -76.3330], oswego: [43.4553, -76.5105],
+    boldt: [44.3440, -75.9220], capeVincent: [44.1270, -76.3330], sackets: [43.9460, -76.1190], cv2:[44.0600,-76.2700], sk2:[43.8800,-76.2300], sk3:[43.7000,-76.3700], oswego: [43.4553, -76.5105],
     phoenix: [43.2310, -76.3010], pittsford: [43.0900, -77.5150],
     buffalo: [42.8864, -78.8784], niagara: [43.0962, -79.0377]
   };
@@ -40,6 +40,7 @@
     jolly: { t: 'Jolly Island', s: 'Jun 22\u201325 \u00b7 Rudi &amp; Lee hiking up to Sissy\u2019s memorial' },
     boldt: { t: 'Boldt Castle (Heart Island)', s: 'Jun 27\u201328 \u00b7 Boat run with Mike Calabrese' },
     capeVincent: { t: 'Cape Vincent, NY', s: 'Aug 29 \u00b7 First overnight stop on the canal trip' },
+    sackets: { t: 'Sackets Harbor, NY', s: 'Aug 30 \u00b7 Overnight stop on Lake Ontario' },
     oswego: { t: 'Oswego, NY', s: 'Aug 31 \u00b7 Entering the Oswego Canal from Lake Ontario' },
     phoenix: { t: 'Phoenix, NY', s: 'Sep 1 \u00b7 Overnight canal wall stop &amp; MV Thunderbolt' },
     pittsford: { t: 'Pittsford, NY', s: 'Sep 19 \u00b7 Arriving home at the Erie Canal wall' }
@@ -75,8 +76,8 @@
       pins: ['clayton'], link: 'boat-story.html',
       note: 'Summer boat runs, 4th of July fireworks, and an October trip to meet Hayes Danforth.', octLink: 'clayton-october.html' },
     { n: 'Boat Season &amp; Erie Canal', d: 'June 2 \u2013 September 19, 2026', v: 'boat',
-      pts: ['clayton','west1','west2','west3','west4','west5','jolly','east1','east2','east3','east4','east5','east6','clayton','boldt','clayton','capeVincent','oswego','phoenix','pittsford'],
-      pins: ['jolly','boldt','capeVincent','oswego','phoenix','pittsford'], link: 'boat-story.html',
+      pts: ['clayton','west1','west2','west3','west4','west5','jolly','east1','east2','east3','east4','east5','east6','clayton','boldt','clayton','capeVincent','cv2','sackets','sk2','sk3','oswego','phoenix','pittsford'],
+      pins: ['jolly','boldt','capeVincent','sackets','oswego','phoenix','pittsford'], link: 'boat-story.html',
       note: 'Clayton and the Thousand Islands, Jolly Island, Boldt Castle, and the Clayton-to-Pittsford canal run.' },
     { n: 'Charleston Trip: Annie &amp; Max\u2019s Wedding', d: 'July 21\u201326, 2026', v: 'myp', pts: ['rochester','stateCollege','charleston','rochester'],
       pins: ['charleston'], link: 'charleston.html' },
