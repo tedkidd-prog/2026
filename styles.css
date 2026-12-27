@@ -868,3 +868,46 @@ figcaption.photo-summary {
   .chapter-feed .shell-actions { margin-left: 2.5%; }
   .chapter-feed .shell-actions .expand-btn { margin-left: 0; }
 }
+
+/* 2026 Year in Driving summary slide under the interactive trips map */
+.driving-summary { margin: 16px 0 4px; }
+.driving-summary img {
+  display: block; width: 100%; height: auto; border-radius: 10px; cursor: pointer;
+  border: 1px solid #d9d9d9; background: #eef1f3;
+}
+.driving-summary figcaption {
+  margin-top: 8px; text-align: center; font-weight: 600;
+  font-size: 1.05rem; line-height: 1.45; color: #1f2328;
+}
+
+/* Darker muted sage-green page background; text that sits directly on it is light for contrast */
+:root { --bg: #4f6152; }
+body { background: var(--bg); }
+.site-footer { color: #f1f4ef; border-top-color: rgba(255,255,255,0.35); }
+.chapter-intro,
+.chapter-intro p,
+.gallery-section > h2,
+.stage-header h2,
+.stage-tag,
+
+.gallery-section > .gallery-blurb { color: #eef2ec; }
+.photo-summary,
+figcaption.photo-summary,
+.spotlight-summary,
+.video-caption,
+.feed-map figcaption { color: #f7f4ec; }
+.chapter-nav a.chapter-link,
+.chapter-nav a.chapter-link:visited,
+.boat-album-link a,
+.boat-season-feed .boat-album-link a,
+.video-caption a.chapter-link,
+.video-caption a.chapter-link:visited { color: #eef3ff; }
+.chapter-nav a.chapter-link:hover { color: #ffffff; }
+.chapter-nav { border-top-color: rgba(255,255,255,0.35); }
+.stage-header { border-bottom-color: rgba(255,255,255,0.35); }
+.chapter-link.disabled, .menu-drawer li.menu-pending a { color: #999; }
+@media (max-width: 640px) {
+  .driving-summary { margin-left: -12px; margin-right: -12px; }
+  .driving-summary img { border-radius: 0; border-left: 0; border-right: 0; }
+  .driving-summary figcaption { padding: 0 12px; }
+}

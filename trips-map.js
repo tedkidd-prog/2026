@@ -29,7 +29,7 @@
   };
   var stopLabels = {
     westWarwick: { t: 'East Greenwich, RI', s: 'Jan 8 \u00b7 Sleepwalker movie premiere at the Greenwich Odeum' },
-    bristol: { t: 'Bristol, RI', s: 'Jan 9 \u00b7 Dinner with Alice' },
+    bristol: { t: 'Bristol, RI', s: 'Jan 9 \u00b7 Dinner with cousin Alice &amp; family' },
     hickory: { t: 'Hickory, NC', s: 'Feb 7 \u00b7 Rex\u2019s first lacrosse game (#2 Tampa 13, #7 Lenoir-Rhyne 10)' },
     asheville: { t: 'Asheville, NC', s: 'Feb 7\u20138 \u00b7 Overnight stay after Hickory' },
     miamiBeach: { t: 'Miami Beach, FL', s: 'Feb 9\u201313 \u00b7 Miami International Boat Show' },
@@ -48,7 +48,7 @@
   var trips = [
     { n: 'Rhode Island', d: 'January 8\u201311, 2026', v: 'myp', pts: ['rochester','westWarwick','bristol','germantown','rochester'],
       pins: ['westWarwick','bristol'], link: 'rhode-island.html',
-      note: 'Sleepwalker premiere at the Greenwich Odeum, dinner with Alice in Bristol, and an overnight with Toni &amp; Lucy in Germantown.' },
+      note: 'Sleepwalker premiere at the Greenwich Odeum, dinner with cousin Alice and her family in Bristol, and an overnight with Toni &amp; Lucy in Germantown.' },
     { n: 'Old Forge / Inlet, NY', d: 'January 17\u201319, 2026', v: 'truck', pts: ['rochester','inlet','oldForge','rochester'],
       pins: ['inlet'], link: 'old-forge.html',
       note: 'A winter trip to the Adirondacks.' },
