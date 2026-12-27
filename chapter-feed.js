@@ -104,7 +104,7 @@
     'july-fireworks.html': ['spoke-3-clayton-sunsets', '538 Riverside Drive, Clayton, NY'],
     'spoke-4-french-bay.html': ['spoke-3-clayton-sunsets', 'French Bay Marina, Clayton, NY \u00b7 Boat'],
     'spoke-5-riverside-drive.html': ['spoke-3-clayton-sunsets', 'Clayton, NY \u00b7 Boat'],
-    'spoke-6-jim-lisa.html': ['spoke-3-clayton-sunsets', 'Clayton, NY \u00b7 Boat'],
+    'spoke-6-jim-lisa.html': ['spoke-1-rudi-lee', 'Boat route \u00b7 Clayton \u2192 west of Grindstone \u2192 Jolly Island \u2192 east of Grindstone \u2192 Clayton \u00b7 Boat'],
     'spoke-7-canal-trip.html': ['spoke-7-canal-trip', 'Boat route \u00b7 Clayton \u2192 Cape Vincent \u2192 Oswego \u2192 Phoenix \u2192 Pittsford \u00b7 Boat']
   };
 
