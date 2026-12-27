@@ -119,6 +119,7 @@ a.chapter-link:hover { color: #1a0dab; text-decoration-thickness: 2px; }
 }
 .hero-img-wrap.portrait {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   padding: 24px 16px;
@@ -784,6 +785,7 @@ figcaption.photo-summary {
   background: transparent;
 }
 .hero-photo-summary { padding: 10px 16px 0; }
+.hero-img-wrap.portrait .hero-photo-summary { color: #f3f4f6; text-align: center; padding: 10px 8px 0; }
 .spotlight-summary { color: #1f2328; }
 .lead-summary { margin: 8px auto 12px; }
 

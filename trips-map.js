@@ -69,9 +69,6 @@
       note: 'Trips down to State College to visit Liz\u2019s uncle, Martin Cameron.' },
     { n: 'Niagara Falls Day Trip', d: 'May 11, 2026', v: 'myp24', pts: ['rochester','niagara','rochester'],
       pins: ['niagara'], soon: true },
-    { n: 'Troy: The Gilded Age', d: 'May 18\u201319, May 30\u2013Jun 2, Jun 7\u20139 &amp; Jun 22\u201325, 2026', v: 'myp24', pts: ['rochester','troy','rochester'],
-      pins: ['troy'], soon: true,
-      note: 'Costume fitting and three shoots in Troy for Liz\u2019s background work on The Gilded Age.' },
     { n: 'Clayton &amp; Thousand Islands Runs', d: 'Jun\u2013Aug &amp; Oct 26\u201328, 2026', v: 'myp24', pts: ['rochester','clayton','rochester'],
       pins: ['clayton'], link: 'boat-story.html',
       note: 'Summer boat runs, 4th of July fireworks, and an October trip to meet Hayes Danforth.', octLink: 'clayton-october.html' },
@@ -82,7 +79,7 @@
     { n: 'Charleston Trip: Annie &amp; Max\u2019s Wedding', d: 'July 21\u201326, 2026', v: 'myp', pts: ['rochester','stateCollege','charleston','rochester'],
       pins: ['charleston'], link: 'charleston.html' },
     { n: 'Jamestown, NY: Lucille Ball Museum', d: 'October 11, 2026', v: 'myp', pts: ['rochester','jamestown','rochester'],
-      pins: ['jamestown'], soon: true },
+      pins: ['jamestown'], link: 'jamestown.html' },
     { n: 'Andrew Camarata Book Signing', d: 'December 11\u201312, 2026', v: 'truck', pts: ['rochester','tremper','rochester'],
       pins: ['tremper'], link: 'camarata.html' }
   ];

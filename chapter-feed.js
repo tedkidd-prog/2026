@@ -96,6 +96,7 @@
     'langhorne-tannersville.html': ['langhorne-tannersville', 'Trip route \u00b7 Rochester \u2192 Langhorne / Philly \u2192 Rochester \u00b7 26MYP'],
     'charleston.html': ['charleston', 'Trip route \u00b7 Rochester \u2192 State College \u2192 Charleston \u2192 Rochester \u00b7 26MYP'],
     'camarata.html': ['camarata', 'Trip route \u00b7 Rochester \u2192 Mount Tremper \u2192 Rochester \u00b7 Truk'],
+    'jamestown.html': ['jamestown', 'Trip route \u00b7 Rochester \u2192 Jamestown \u2192 Rochester \u00b7 26MYP'],
     'clayton-october.html': ['clayton-october', 'Trip route \u00b7 Rochester \u2192 Clayton \u2192 Rochester \u00b7 Truk'],
     'boat-story.html': ['boat-story', 'Boat route \u00b7 Clayton & the Thousand Islands \u2192 Erie Canal \u2192 Pittsford \u00b7 Boat'],
     'spoke-1-rudi-lee.html': ['spoke-1-rudi-lee', 'Boat route \u00b7 Clayton \u2192 Jolly Island \u00b7 Boat'],
@@ -269,7 +270,7 @@
       var open = mapsBtn.getAttribute('aria-expanded') === 'true';
       mapsPanel.hidden = open;
       mapsBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
-      mapsBtn.textContent = open ? 'Show all trip maps (19)' : 'Hide trip maps';
+      mapsBtn.textContent = open ? 'Show all trip maps (20)' : 'Hide trip maps';
     });
   }
 
