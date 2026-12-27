@@ -186,22 +186,24 @@
     var lead = shell.querySelector('.shell-lead');
     var loaded = false;
     var n = btn.getAttribute('data-count');
+    var showLabel = btn.textContent.trim() || ('Show photos (' + n + ')'); /* keep custom labels such as "Show videos (6)" */
+    var noun = /video/i.test(showLabel) ? 'videos' : 'photos';
     btn.addEventListener('click', function () {
       var open = btn.getAttribute('aria-expanded') === 'true';
       if (open) {
         panel.hidden = true;
         btn.setAttribute('aria-expanded', 'false');
-        btn.textContent = 'Show photos (' + n + ')';
+        btn.textContent = showLabel;
         return;
       }
       var reveal = function () {
         panel.hidden = false;
         btn.setAttribute('aria-expanded', 'true');
-        btn.textContent = 'Hide photos';
+        btn.textContent = 'Hide ' + noun;
       };
       if (loaded) { reveal(); return; }
       btn.disabled = true;
-      btn.textContent = 'Loading photos…';
+      btn.textContent = 'Loading ' + noun + '…';
       fetch(src).then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.text();
@@ -243,7 +245,7 @@
         var collapse = document.createElement('button');
         collapse.type = 'button';
         collapse.className = 'expand-btn collapse-btn';
-        collapse.textContent = 'Hide photos';
+        collapse.textContent = 'Hide ' + noun;
         collapse.addEventListener('click', function () {
           btn.click();
           shell.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -254,7 +256,7 @@
         reveal();
       }).catch(function () {
         btn.disabled = false;
-        btn.textContent = 'Show photos (' + n + ')';
+        btn.textContent = showLabel;
         window.location.href = src;
       });
     });
