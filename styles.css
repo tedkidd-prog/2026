@@ -911,3 +911,39 @@ figcaption.photo-summary,
   .driving-summary img { border-radius: 0; border-left: 0; border-right: 0; }
   .driving-summary figcaption { padding: 0 12px; }
 }
+
+.hero-pair {
+  display: grid;
+  grid-template-columns: 1.15fr 0.9fr;
+  gap: 10px;
+  padding: 12px;
+  background: #1a1c1b;
+  align-items: stretch;
+}
+.hero-pair figure {
+  margin: 0;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1c1b;
+}
+.hero-pair img {
+  width: 100%;
+  height: 100%;
+  max-height: 62vh;
+  object-fit: contain;
+  display: block;
+  border-radius: 8px;
+}
+.greeting-card p + p { margin-top: 14px; }
+@media (max-width: 700px) {
+  .hero-pair {
+    grid-template-columns: 1fr;
+    padding: 8px;
+    gap: 8px;
+  }
+  .hero-pair img { max-height: none; height: auto; }
+  .greeting-card { padding: 18px 16px; }
+  .greeting-card p { font-size: 17px; }
+}

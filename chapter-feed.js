@@ -93,7 +93,7 @@
     'southern-trip.html': ['southern-trip', 'Trip route \u00b7 Rochester \u2192 Hickory \u2192 Miami Beach \u2192 Beaufort \u2192 Rochester \u00b7 26MYP'],
     'norwalk.html': ['norwalk', 'Trip route \u00b7 Rochester \u2192 Norwalk \u2192 Rochester \u00b7 26MYP'],
     'easter.html': ['easter', 'Trip route \u00b7 Rochester \u2192 Germantown \u2192 Rochester \u00b7 26MYP'],
-    'langhorne-tannersville.html': ['langhorne-tannersville', 'Trip route \u00b7 Rochester \u2192 Langhorne / Philly \u2192 Tannersville \u2192 Rochester \u00b7 26MYP'],
+    'langhorne-tannersville.html': ['langhorne-tannersville', 'Trip route \u00b7 Rochester \u2192 Langhorne / Philly \u2192 Rochester \u00b7 26MYP'],
     'charleston.html': ['charleston', 'Trip route \u00b7 Rochester \u2192 State College \u2192 Charleston \u2192 Rochester \u00b7 26MYP'],
     'camarata.html': ['camarata', 'Trip route \u00b7 Rochester \u2192 Mount Tremper \u2192 Rochester \u00b7 Truk'],
     'clayton-october.html': ['clayton-october', 'Trip route \u00b7 Rochester \u2192 Clayton \u2192 Rochester \u00b7 24MYP'],
