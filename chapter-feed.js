@@ -115,7 +115,7 @@
     var fig = document.createElement('figure');
     fig.className = 'feed-map';
     var img = document.createElement('img');
-    img.src = 'img/maps/' + m[0] + '.jpg' + ((m[0] === 'spoke-7-canal-trip' || m[0] === 'clayton-october') ? '?v=2' : '');
+    img.src = 'img/maps/' + m[0] + '.jpg' + (m[0] === 'spoke-7-canal-trip' ? '?v=3' : (m[0] === 'clayton-october' ? '?v=2' : (m[0] === 'boat-story' ? '?v=2' : '')));
     img.alt = m[1];
     img.loading = 'lazy';
     img.decoding = 'async';
